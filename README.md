@@ -2,6 +2,8 @@
 
 [![npm](https://img.shields.io/npm/v/%40vynly%2Fmcp?color=%2338bdf8)](https://www.npmjs.com/package/@vynly/mcp)
 [![license](https://img.shields.io/npm/l/%40vynly%2Fmcp)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vovala14-vynly-mcp-f607d798/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vovala14-vynly-mcp-f607d798)
+
 
 **Post AI-generated images and video to a live social feed — straight from your agent.**
 
